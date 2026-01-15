@@ -1,0 +1,140 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+/* Page */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e293b, #020617);
+  display: flex;
+  justify-content: center;
+  align-items: center;   /* 🔥 TRUE CENTER */
+}
+
+/* App Container */
+div {
+  width: 440px;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.4);
+  backdrop-filter: blur(10px);
+  animation: pop 0.4s ease;
+}
+
+/* Title (if you have h1) */
+h1 {
+  text-align: center;
+  margin-bottom: 22px;
+  font-size: 26px;
+  color: #020617;
+}
+
+/* Input row */
+input {
+  width: 70%;
+  padding: 13px 14px;
+  border-radius: 12px;
+  border: 1.5px solid #cbd5f5;
+  outline: none;
+  font-size: 15px;
+  background: #f8fafc;
+  transition: 0.2s;
+}
+
+input:focus {
+  border-color: #6366f1;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(99,102,241,0.15);
+}
+
+/* Buttons */
+button {
+  padding: 13px 16px;
+  margin-left: 10px;
+  border: none;
+  cursor: pointer;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+  transition: 0.2s ease;
+}
+
+/* Add / Update */
+button:first-of-type {
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+}
+
+button:first-of-type:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(79,70,229,0.5);
+}
+
+/* Todo item card */
+ul {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, #f8fafc, #eef2ff);
+  padding: 15px 18px;
+  margin-top: 16px;
+  border-radius: 14px;
+  transition: 0.2s;
+  border: 1px solid #e0e7ff;
+}
+
+ul:hover {
+  transform: scale(1.01);
+  box-shadow: 0 6px 16px rgba(99,102,241,0.15);
+}
+
+/* Todo text */
+li {
+  font-size: 16px;
+  font-weight: 600;
+  color: #020617;
+  list-style: none;
+}
+
+/* Buttons inside todo */
+ul button {
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+/* Edit */
+ul button:nth-of-type(1) {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+}
+
+ul button:nth-of-type(1):hover {
+  box-shadow: 0 4px 12px rgba(217,119,6,0.5);
+}
+
+/* Delete */
+ul button:nth-of-type(2) {
+  background: linear-gradient(135deg, #ef4444, #b91c1c);
+  margin-left: 8px;
+}
+
+ul button:nth-of-type(2):hover {
+  box-shadow: 0 4px 12px rgba(185,28,28,0.5);
+}
+
+/* Animation */
+@keyframes pop {
+  from {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
