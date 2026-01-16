@@ -1,7 +1,8 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
-import App from './joke genrateter/App'
+// import App from './joke genrateter/App'
+import App from './App'
 // import { RouterProvider } from 'react-router-dom'
 // import routes from './routing/router'
 
